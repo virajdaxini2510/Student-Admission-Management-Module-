@@ -1,0 +1,8 @@
+C:\Users\a\source\repos\sms\sms\bin\Debug\sms.exe.config
+C:\Users\a\source\repos\sms\sms\bin\Debug\sms.exe
+C:\Users\a\source\repos\sms\sms\bin\Debug\sms.pdb
+C:\Users\a\source\repos\sms\sms\obj\Debug\sms.csproj.AssemblyReference.cache
+C:\Users\a\source\repos\sms\sms\obj\Debug\sms.csproj.CoreCompileInputs.cache
+C:\Users\a\source\repos\sms\sms\obj\Debug\sms.exe
+C:\Users\a\source\repos\sms\sms\obj\Debug\sms.pdb
+C:\Users\a\source\repos\sms\sms\obj\Debug\sms.exe.config
